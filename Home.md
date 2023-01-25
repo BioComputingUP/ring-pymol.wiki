@@ -7,7 +7,7 @@ RING-PyMOL Wiki. Here you can find all the information about how to use the plug
 <img align="right" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/configuration.png" width="400" />
 
 
-- `Run locally` - You can execute RING from a [local instance](https://biocomputingup.it/downloads) or on a remote server using the [RING webserver API](https://ring.biocomputingup.it). Windows users are forced to use the API as the RING software works only in Linux and MacOS
+- `Run locally` - You can execute RING from a [local instance](https://biocomputingup.it/downloads) or on a remote server using the [RING webserver API](https://ring.biocomputingup.it). Windows users are constrained to use the API as the RING software works only in Linux and MacOS operative systems.
 - `Rerun RING every time` - If you modify the underlying structure is better to rerun RING to avoid inconsistencies when the structure is modified
 - `RING executable` - Path to the RING executable. By default, RING-PyMOL test a list of default paths, if it fail the field is empty
 - `Edges` - The options for the edge calculation

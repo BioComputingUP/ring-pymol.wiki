@@ -1,9 +1,4 @@
-
-# Usage
-
-## Configuration
-
-### RING
+# Configuration
 
 In the configuration tab you can configure the settings for the RING software
 

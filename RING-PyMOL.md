@@ -132,7 +132,7 @@ removing the ones that are constantly present in the structure. This limits the 
 significance. Once the correlation matrix is produced more filters can be applied to it, removing points where the
 correlation coefficient is not high or low enough, or filtering on the p-value of the correlation. For further reading
 on how the coefficient is computed and what the p-value is please refer
-to https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html
+to [[https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html]]
 
 The results of the calculation is a table composed by various column, from left to right we find:
 
@@ -218,7 +218,7 @@ The plugin can be tested with the following example:
 5. Once the results are ready they will be parsed and visualized on the structure in the PyMOL interface.
 
 <p align="center">
-    <img height="400" src="doc_imgs/edges.png" width="650"/>
+    <img height="400" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/edges.png" width="650"/>
 </p>
 
 
@@ -228,7 +228,6 @@ The plugin can be tested with the following example:
    <p align="center">
        <img height="400" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/contact_map.png" width="650"/>
    </p>
-[[https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/contact_map.png]]
 
 7. Finally, we can also try to cluster a multi-state object, with a RMSD-based clustering. We can for example set a
    threshold criterion on the RMSD value for cutting the hierarchical clustering, yielding a certain number of clusters.
@@ -237,5 +236,5 @@ The plugin can be tested with the following example:
    clusters:
 
    <p align="center">
-       <img height="400" src="doc_imgs/clusters.png" width="650"/>
+       <img height="400" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/clusters.png" width="650"/>
    </p>

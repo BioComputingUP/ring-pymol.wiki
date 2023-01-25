@@ -170,7 +170,7 @@ By default the clustering is done only on the $C\alpha$ atoms, so it can be fast
 necessary one can change it taking in consideration all the atoms in the structure.
 
 The clustering method to compute the linkage matrix can be changed, and it can be one of the ones described
-here: https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html
+here: [[https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html]]
 
 The clustering will be computed on demand, when the user wants to get one of the two plots to visualize the clustering
 or wants to generate a new object with the representative states of the clustering. Once the hierarchical clustering is

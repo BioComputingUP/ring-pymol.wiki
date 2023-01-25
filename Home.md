@@ -2,56 +2,39 @@ RING-PyMOL Wiki. Here you can find all the information about how to use the plug
 
 ## Configuration
 
+### RING
+
 <img align="right" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/configuration.png" width="400" />
 
-
-- You can execute RING from a [local instance](https://biocomputingup.it/downloads) or on a remote server using the [RING webserver API](https://ring.biocomputingup.it). Windows users are forced to use the API as the RING software works only in Linux and MacOS 
-- The location of the RING executable, if it is placed on the default location it will be picked up automatically
-- The options for the edge filtering
+- `Run locally` - You can execute RING from a [local instance](https://biocomputingup.it/downloads) or on a remote server using the [RING webserver API](https://ring.biocomputingup.it). Windows users are forced to use the API as the RING software works only in Linux and MacOS
+- `Rerun RING every time` - If you modify the underlying structure is better to rerun RING to avoid inconsistencies when the structure is modified
+- `RING executable` - Path to the RING executable. By default, RING-PyMOL test a list of default paths, if it fail the field is empty
+- `Edges` - The options for the edge calculation
     - Multi: Computes multiple edges for a pair of nodes, filtering out connections triangular connections like the one
       showed in the image below. It retains the connection with the lower distance computed between the interacting
-      atoms.
+      atoms
 
-    - One:Return only the most valuable connection between two residues.
+    - One:Return only the most valuable connection between two residues
 
-    - All: Return all the connections found.
-- Sequence separation, the minimum distance that is required between two residues in the sequence to compute the
-  interactions between them.
-- Distance thresholds, the maximum distance that can exist between two atoms (or residues) to have a specific
-  interaction
-- Re-execute RING every time: use this checkbox if you want to override the save function for the RING results of the
-  plugin and re-execute the software each time instead of filtering the stored result. Use this if you modified the
-  object or if you loaded a different version of the same object.
+    - All: Return all the connections found
+- `Sequence separation` - The minimum sequence distance between two residues to be considered for an interaction
+- `Distance thresholds` - The maximum euclidean distance between two atoms (or pseudo-atoms) to be considered for an interaction
 
 ### Visualization
 
-This tab is reserved for settings of the CGO (the edges) and we can find settings regarding
-
-- The width of the edge
-- The transparency of the edge
-- The color of the edge associated to each type of interaction calculated by RING
+This tab let you customize the width, transparency and colors of the edges visualized.
 
 
+## RING execution
 
+The plugin can be tested with the following example:
 
-## Executing RING and visualize the edges
+1. Download the multi-state structure 2H9R from PDBe-KB. Type `fetch 2h9r` in the PyMOL command line
+2. Open the RING-PyMOL plugin. `Plugin` $\rightarrow$ `Ring plugin` or type in the command line `ring_plugin`
+3. On the plugin top bar the PyMOL object 2h9r should be already selected. Now you can execute RING with the button `Execute RING`. This will run the RING executable (if present), or call the web server depending on your configuration
+5. Once the results are ready you should see lines (edges) connecting atoms and two new Compiled Graphic Objects (CGO) representing interacting residues/groups of atoms `obj_nodes` and the interactions `obj_edges`. Edge objects contains sub-objects grouping interaction of the same type `obj_interactionType`
 
-To run RING on a structure you can fetch a PDB structure from the PDB repository with the command `fetch PDB_ID`. Then
-open the plugin and at the top check that the object you fetched is selected in the drop-down menu.
-
-To run RING on that object press the `Execute RING` button. The RING software will be executed on the selected object.
-You can see the execution progress on the progress bar that appears when the object is exported and loaded into RING.
-
-The drawing of the computed edges is automatic and they will be filtered in compliance with the selected filters.
-
-The edges are loaded as Compiled Graphic Objects (CGO) in PyMOL grouped by interaction type `obj_interactionType` and
-finally all the interactions for that objects are placed in a group called `obj_edges`.
-
-The shown interactions are shown state-by-state, meaning that the interactions are shown for a specific state. If you
-navigate to different states the interactions will change showing the interactions for that particular state.
-
-In the same way a selection for the nodes involved in a interaction is created, and all the selected nodes are placed in
-a group called `obj_nodes`.
+Interactions are shown state-by-state. If you navigate to different states the interactions may change, depending on the conformational heterogeneity of the ensemble.
 
 ### Filtering the results
 
@@ -62,6 +45,8 @@ Interactions that have a frequency that is not in that range will be filtered ou
 To visualize the results click on the `Show` button if RING was already launched, or `Execute RING` on the object.
 
 ## Nodes
+<img align="right" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/nodes_tab.png" width="400" />
+
 
 ### Pairwise interaction plot
 
@@ -93,6 +78,9 @@ total number of states.
 Select the interaction of interest and then click on `Color nodes` to color the nodes in the structure.
 
 ## Edges
+
+<img align="right" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/edges_tab.png" width="400" />
+
 
 ### Interaction plots
 

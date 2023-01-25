@@ -225,7 +225,7 @@ The plugin can be tested with the following example:
    E.g. we can see the `probabilistic interchain residue contact map` of the $\pi-\pi$ stack interactions:
 
    <p align="center">
-       <img height="400" src="doc_imgs/contact_map.png" width="650"/>
+       <img height="400" src="https://github.com/BioComputingUP/ring-pymol/doc_imgs/contact_map.png" width="650"/>
    </p>
 
 7. Finally, we can also try to cluster a multi-state object, with a RMSD-based clustering. We can for example set a

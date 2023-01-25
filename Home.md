@@ -1,10 +1,8 @@
-RING-PyMOL Wiki. Here you can find all the information about how to use the plugin and how the calculations are performed.
+RING-PyMOL Wiki. Here you can find all the information about how to use the plugin and how the calculations are performed. Install information are provided in the [README](https://github.com/BioComputingUP/ring-pymol).
 
 ## Configuration
 
-In the configuration tab you can configure the settings for the RING software
-
-- If you want to execute RING locally or on a remote server using the RING WS APIs (https://ring.biocomputingup.it).
+- You can execute RING from a [local instance](https://biocomputingup.it/downloads) or on a remote server using the [RING webserver API](https://ring.biocomputingup.it). Windows users are forced to use the API as the RING software works only in Linux and MacOS 
 - The location of the RING executable, if it is placed on the default location it will be picked up automatically
 - The options for the edge filtering
     - Multi: Computes multiple edges for a pair of nodes, filtering out connections triangular connections like the one

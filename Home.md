@@ -1,6 +1,6 @@
 RING-PyMOL Wiki. Here you can find all the information about how to use the plugin and how the calculations are performed. Install information are provided in the [README](https://github.com/BioComputingUP/ring-pymol).
 
-## Configuration
+# Configuration
 
 ### RING
 
@@ -142,8 +142,8 @@ number of states to highlight contact and conformational patterns emerging durin
 
 ### Hierarchical clustering
 
-RING-PyMOL provides a hierarchical clustering based on all-vs-all RMSD distances across the states $(n\times n)$.
-By default, RMSD is calculated considering only $C\alpha$ atoms for a faster computation.
+RING-PyMOL provides a hierarchical clustering based on all-vs-all RMSD distance calculated across all states $(n\times n)$.
+By default, RMSD is calculated superimposing only the $C\alpha$ atoms for a faster computation. Superimposition is calculated using the BioPython [superimposer](https://biopython.org/docs/latest/api/Bio.PDB.Superimposer.html) module.
 The clustering algorithm can be selected from those provide by the SciPy Hierarchy module [here](https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html).
 The clustering is computed on demand, when you click on plot or `Create object` buttons. The latter generates/updates an object with the representative states of the clusters. Once the hierarchical clustering is computed, the hierarchy tree can be cut by RMSD or by number of clusters.
 

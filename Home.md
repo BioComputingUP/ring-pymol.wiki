@@ -1,4 +1,6 @@
-# Configuration
+RING-PyMOL Wiki. Here you can find all the information about how to use the plugin and how the calculations are performed.
+
+## Configuration
 
 In the configuration tab you can configure the settings for the RING software
 

@@ -2,7 +2,7 @@ RING-PyMOL Wiki. Here you can find all the information about how to use the plug
 
 ## Configuration
 
-<img style="float: right;" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/configuration.png" width="400" />
+<img align="right" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/configuration.png" width="400" />
 
 
 - You can execute RING from a [local instance](https://biocomputingup.it/downloads) or on a remote server using the [RING webserver API](https://ring.biocomputingup.it). Windows users are forced to use the API as the RING software works only in Linux and MacOS 

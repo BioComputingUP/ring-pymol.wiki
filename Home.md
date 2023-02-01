@@ -137,7 +137,7 @@ residue pair interaction plot on two edges to confirm that the correlation or an
 
 <img align="right" src="https://github.com/BioComputingUP/ring-pymol/blob/main/doc_imgs/clusters.png" height="400" />
 
-When dealing with large multi-state structures like those derived from molecular dynamics simulations it can be helpful to reduce the
+When dealing with large multi-state structures like those derived from molecular dynamics simulations, it can be helpful to reduce the
 number of states to highlight contact and conformational patterns emerging during the simulation.
 
 ### Hierarchical clustering
@@ -152,12 +152,12 @@ The clustering is computed on demand, when you click on plot or `Create object` 
 Two different plots can be produced with the results of the clustering, giving the user an idea of the distribution of
 the clusters, their densities and separations.
 
-`Hierarchical clusters` - Shows the hierarchy tree of the clusters. 
+`Hierarchical clusters` - It shows the hierarchy tree of the clusters. 
 In the **x** axis the labels are **cluster representative -(#
 states in cluster)**, i.e. the state with the lowest sum of distances between all
 other states in the same cluster.
 
-`State clusters` - Shows each state as a cell, different colors represent different clusters. 
+`State clusters` - it shows each state as a cell, different colors represent different clusters. 
 This provides an overview of the conformational dynamic across the simulation. 
 Hovering a cell shows the state number and the corresponding cluster.
 
